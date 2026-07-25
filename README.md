@@ -127,20 +127,6 @@ uvicorn main:app --reload
 cd frontend
 npm install
 npm start
-```
-
----
-
-#  Screenshots
-
-You can add screenshots of:
-
-- Login Page
-- Dashboard
-- Document Upload
-- AI Chat
-- Search Interface
-- Search History
 
 ---
 
@@ -170,11 +156,11 @@ You can add screenshots of:
 
 **Bachelor in security informatique and network**
 
-📍 Laâyoune, Morocco
+ Laâyoune, Morocco
 
-📧 settarhajar2@gmail.com
+ settarhajar2@gmail.com
 
-💼 Passionate about Cybersecurity, Networks and Web Development.
+ Passionate about Cybersecurity, Networks and Web Development.
 
 ---
 
