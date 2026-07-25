@@ -1,0 +1,132 @@
+.chat-container {
+  max-width: 850px;
+  height: 90vh;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  overflow: hidden;
+  font-family: "Inter", sans-serif;
+  background: #0b0f19;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* HEADER */
+.chat-header {
+  padding: 14px;
+  background: #111827;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  border-bottom: 1px solid #1f2937;
+}
+
+/* CHAT AREA */
+.chat-box {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background: #0b0f19;
+}
+
+/* SCROLLBAR */
+.chat-box::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 10px;
+}
+
+/* MESSAGE ROW */
+.message-row {
+  display: flex;
+  margin: 10px 0;
+}
+
+/* ALIGNMENTS */
+.message-row.user {
+  justify-content: flex-end;
+}
+
+.message-row.assistant {
+  justify-content: flex-start;
+}
+
+/* BUBBLES */
+.bubble {
+  max-width: 70%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.4;
+  white-space: pre-wrap;
+}
+
+/* USER BUBBLE */
+.bubble.user {
+  background: #4f46e5;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+/* ASSISTANT BUBBLE */
+.bubble.assistant {
+  background: #1f2937;
+  color: #e5e7eb;
+  border-bottom-left-radius: 4px;
+}
+
+/* SOURCES */
+.sources {
+  margin-top: 8px;
+  font-size: 11px;
+  opacity: 0.7;
+  border-top: 1px solid #374151;
+  padding-top: 6px;
+}
+
+/* TYPING */
+.typing {
+  font-size: 13px;
+  color: #9ca3af;
+  padding: 10px;
+}
+
+/* INPUT AREA */
+.input-box {
+  display: flex;
+  padding: 12px;
+  background: #111827;
+  border-top: 1px solid #1f2937;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #374151;
+  background: #0b0f19;
+  color: white;
+  outline: none;
+}
+
+.input-box input::placeholder {
+  color: #6b7280;
+}
+
+.input-box button {
+  margin-left: 10px;
+  padding: 10px 16px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.input-box button:hover {
+  background: #4338ca;
+}
